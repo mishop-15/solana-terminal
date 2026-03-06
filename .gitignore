@@ -1,0 +1,15 @@
+
+node_modules/
+.env
+.env.local
+.DS_Store
+
+# Backend specific
+backend/node_modules/
+backend/prisma/dev.db
+backend/prisma/dev.db-journal
+
+# Frontend specific
+frontend/node_modules/
+frontend/.next/
+frontend/out/

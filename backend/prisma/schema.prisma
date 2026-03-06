@@ -1,0 +1,15 @@
+datasource db {
+  provider = "sqlite"
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model TerminalHistory {
+  id        Int      @id @default(autoincrement())
+  wallet    String?
+  command   String
+  response  String
+  createdAt DateTime @default(now())
+}
